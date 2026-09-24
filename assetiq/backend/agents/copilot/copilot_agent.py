@@ -43,7 +43,7 @@ def run(user_query, plant_name=None):
     
     # Step 3: Ask Groq LLM with context
     response = client.chat.completions.create(
-        model="llama-3.3-70b-versatile",
+        model="openai/gpt-oss-120b",
         messages=[
             {"role": "system", "content": SYSTEM_PROMPT},
             {"role": "user",   "content": 
